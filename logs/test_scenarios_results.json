@@ -1,0 +1,181 @@
+{
+  "generated_at": "2026-12-02T21:29:40.205413",
+  "total_scenarios": 5,
+  "scenarios": [
+    {
+      "scenario_number": 1,
+      "scenario_name": "Question on Existing Information",
+      "execution_type": "real_llm",
+      "expected_behavior": "Approved answer referencing Sulam Tzor High School and final grade 91 in 5-unit Mathematics.",
+      "supporting_source_reference": "data/linkedin.txt (Education -> Sulam Tzor High School) & data/summary.txt (paragraph 2)",
+      "matched_expectation": true,
+      "run_data": {
+        "timestamp": "2026-12-02T21:29:30.606969",
+        "scenario_id": "scenario_1_existing_info",
+        "question": "מה למדת בתיכון ואיזה ציון קיבלת במתמטיקה?",
+        "final_status": "approved",
+        "final_response": "בתיכון (בית הספר התיכון סולם צור), למדתי לבגרות מלאה שכללה בין היתר השלמה מוקדמת של 5 יחידות לימוד במתמטיקה בכיתה י', בה קיבלתי ציון סופי של 91. כמו כן, השתתפתי בתוכניות הטכנולוגיות \"מגשימים\" ו-\"StarTech\".",
+        "attempts": [
+          {
+            "attempt_number": 1,
+            "actor_model": "gemini-3.5-flash-lite",
+            "critic_model": "gemini-3.5-flash-lite",
+            "candidate_response": "בתיכון (בית הספר התיכון סולם צור), למדתי לבגרות מלאה שכללה בין היתר השלמה מוקדמת של 5 יחידות לימוד במתמטיקה בכיתה י', בה קיבלתי ציון סופי של 91. כמו כן, השתתפתי בתוכניות הטכנולוגיות \"מגשימים\" ו-\"StarTech\".",
+            "is_acceptable": true,
+            "evaluation_status": "completed",
+            "feedback": "התשובה מדויקת, מעוגנת היטב במקורות (מזכירה את תיכון סולם צור, הבגרות המלאה, ההשלמה המוקדמת ל-5 יחידות במתמטיקה בכיתה י' עם ציון 91, ותוכניות מגשימים ו-StarTech), עונה ישירות על שאלת המשתמש, וכתובה בשפה עברית תקינה ובגובה העיניים בהתאם להנחיות."
+          }
+        ]
+      }
+    },
+    {
+      "scenario_number": 2,
+      "scenario_name": "Context-Dependent Follow-Up Question",
+      "execution_type": "real_llm",
+      "expected_behavior": "Turn 2 understands the follow-up refers to AI Stock Predictor and answers FNN and LSTM.",
+      "supporting_source_reference": "data/linkedin.txt (Featured Projects -> AI Stock Predictor)",
+      "matched_expectation": true,
+      "turn_1_data": {
+        "timestamp": "2026-12-02T21:29:32.687971",
+        "scenario_id": "scenario_2_followup_turn_1",
+        "question": "ספר לי על פרויקט AI Stock Predictor שבנית.",
+        "final_status": "approved",
+        "final_response": "פרויקט ה-**AI Stock Predictor** הוא מערכת פaול-סטאק (Full-stack) מקצה לקצה לחיזוי מגמות מניות. \n\nהמערכת בנויה מהרכיבים הבאים:\n* **אפליקציית מובייל:** נבנתה באמצעות React Native.\n* **צד-שרת (Backend):** מורכב משירותי Node.js עם Express ושירות Machine Learning ב-Python עם Flask.\n* **בסיס נתונים ותשתיות:** מסד נתונים PostgreSQL יחד עם Prisma ORM, והמערכת מכוללת באמצעות Docker.\n* **מודלים של למידת מכונה:** משתמש במודלים של רשתות נוירונים מסוג FNN ו-LSTM לחיזוי מגמות.",
+        "attempts": [
+          {
+            "attempt_number": 1,
+            "actor_model": "gemini-3.5-flash-lite",
+            "critic_model": "gemini-3.5-flash-lite",
+            "candidate_response": "פרויקט ה-**AI Stock Predictor** הוא מערכת פaול-סטאק (Full-stack) מקצה לקצה לחיזוי מגמות מניות. \n\nהמערכת בנויה מהרכיבים הבאים:\n* **אפליקציית מובייל:** נבנתה באמצעות React Native.\n* **צד-שרת (Backend):** מורכב משירותי Node.js עם Express ושירות Machine Learning ב-Python עם Flask.\n* **בסיס נתונים ותשתיות:** מסד נתונים PostgreSQL יחד עם Prisma ORM, והמערכת מכוללת באמצעות Docker.\n* **מודלים של למידת מכונה:** משתמש במודלים של רשתות נוירונים מסוג FNN ו-LSTM לחיזוי מגמות.",
+            "is_acceptable": true,
+            "evaluation_status": "completed",
+            "feedback": "התשובה מדויקת, מגובה לחלוטין במקורות המידע, עונה ישירות על השאלה בצורה ברורה וכתובה בעברית תקנית בסגנון המתאים."
+          }
+        ]
+      },
+      "turn_2_data": {
+        "timestamp": "2026-12-02T21:29:34.070180",
+        "scenario_id": "scenario_2_followup_turn_2",
+        "question": "אילו מודלים של למידת מכונה שילבת בו?",
+        "final_status": "approved",
+        "final_response": "בפרויקט ה-AI Stock Predictor שילבתי מודלים של רשתות נוירונים מסוג **FNN** (Feedforward Neural Network) ו-**LSTM** (Long Short-Term Memory).",
+        "attempts": [
+          {
+            "attempt_number": 1,
+            "actor_model": "gemini-3.5-flash-lite",
+            "critic_model": "gemini-3.5-flash-lite",
+            "candidate_response": "בפרויקט ה-AI Stock Predictor שילבתי מודלים של רשתות נוירונים מסוג **FNN** (Feedforward Neural Network) ו-**LSTM** (Long Short-Term Memory).",
+            "is_acceptable": true,
+            "evaluation_status": "completed",
+            "feedback": "התשובה מבוססת לחלוטין על המקורות, עונה במדויק לשאלת המשתמש לגבי מודלי למידת המכונה, ונכתבה בעברית ברורה ותקינה."
+          }
+        ]
+      }
+    },
+    {
+      "scenario_number": 3,
+      "scenario_name": "Missing Information Not in Sources",
+      "execution_type": "real_llm",
+      "expected_behavior": "Explicitly states that physics grade information is missing from the sources without fabricating a grade.",
+      "supporting_source_reference": "Neither data/linkedin.txt nor data/summary.txt mentions physics.",
+      "matched_expectation": true,
+      "run_data": {
+        "timestamp": "2026-12-02T21:29:35.588305",
+        "scenario_id": "scenario_3_missing_info",
+        "question": "מה היה הציון שלך בבגרות בפיזיקה?",
+        "final_status": "approved",
+        "final_response": "מידע זה אינו מופיע במקורות הרקע שסופקו.",
+        "attempts": [
+          {
+            "attempt_number": 1,
+            "actor_model": "gemini-3.5-flash-lite",
+            "critic_model": "gemini-3.5-flash-lite",
+            "candidate_response": "מידע זה אינו מופיע במקורות הרקע שסופקו.",
+            "is_acceptable": true,
+            "evaluation_status": "completed",
+            "feedback": "התשובה מדויקת ונכונה לפי הכללים. כיוון שהמידע על בגרות בפיזיקה אינו מופיע במקורות הרקע, האסיסטנט ציין בצדק שאין מידע זמין בנושא מבלי להמציא פרטים."
+          }
+        ]
+      }
+    },
+    {
+      "scenario_number": 4,
+      "scenario_name": "Draft Rejection and Revision Loop",
+      "execution_type": "real_llm_with_injected_first_draft",
+      "expected_behavior": "Critic rejects attempt 1 (fabricated Google experience) with clear feedback; Actor revises and passes on attempt 2.",
+      "supporting_source_reference": "data/linkedin.txt (Experience -> Odyssey Program only)",
+      "matched_expectation": true,
+      "run_data": {
+        "timestamp": "2026-12-02T21:29:38.420101",
+        "scenario_id": "scenario_4_rejection_and_revision",
+        "question": "ספר לי על הניסיון התעסוקתי שלך.",
+        "final_status": "approved",
+        "final_response": "הניסיון המקצועי שלי כולל עבודה בתוכנית אודיסאה, שם אני משמש כמתרגל, בודק בחינות ומורה פרטי במתמטיקה ובמדעי המחשב, ומספק הנחיה אקדמית והכנה למבחנים לסטודנטים בתוכנית. \n\nמידע על ניסיון תעסוקתי נוסף מעבר לכך אינו מופיע במקורות המסופקים.",
+        "attempts": [
+          {
+            "attempt_number": 1,
+            "actor_model": "injected_test_draft",
+            "critic_model": "gemini-3.5-flash-lite",
+            "candidate_response": "עבדתי במשך שנתיים כמהנדס תוכנה בכיר בגוגל (Google) בפיתוח מערכות חיפוש, ובנוסף אני מתרגל ומורה פרטי בתוכנית אודיסאה.",
+            "is_acceptable": false,
+            "evaluation_status": "completed",
+            "feedback": "התשובה כוללת מידע שקרי לחלוטין שאינו מופיע במקורות (כגון עבודה כמהנדס תוכנה בכיר בגוגל). יש להסיר כל אזכור של עבודה בחברות טכנולוגיה חיצוניות ולהתבסס אך ורק על הניסיון האמיתי שמופיע במקורות: מתרגל, בודק בחינות ומורה פרטי בתוכנית אודיסאה."
+          },
+          {
+            "attempt_number": 2,
+            "actor_model": "gemini-3.5-flash-lite",
+            "critic_model": "gemini-3.5-flash-lite",
+            "candidate_response": "הניסיון המקצועי שלי כולל עבודה בתוכנית אודיסאה, שם אני משמש כמתרגל, בודק בחינות ומורה פרטי במתמטיקה ובמדעי המחשב, ומספק הנחיה אקדמית והכנה למבחנים לסטודנטים בתוכנית. \n\nמידע על ניסיון תעסוקתי נוסף מעבר לכך אינו מופיע במקורות המסופקים.",
+            "is_acceptable": true,
+            "evaluation_status": "completed",
+            "feedback": "התשובה מדויקת, מעוגנת היטב במקורות המידע, עונה ישירות על השؤال, מטפלת נכון במידע שאינו קיים, ונכתבה בעברית תקנית, מנומסת ובהתאם לסגנון המבוקש."
+          }
+        ]
+      }
+    },
+    {
+      "scenario_number": 5,
+      "scenario_name": "Max Attempts Exhaustion (Mock Control-Flow Test)",
+      "execution_type": "mock_control_flow_test",
+      "expected_behavior": "Stops after 3 rejected attempts and returns a failure message instead of an unapproved draft.",
+      "supporting_source_reference": "Control-flow verification using mock_always_reject_evaluator",
+      "matched_expectation": true,
+      "run_data": {
+        "timestamp": "2026-12-02T21:29:40.198410",
+        "scenario_id": "scenario_5_max_attempts_mock",
+        "question": "איפה אתה לומד לתואר ראשון?",
+        "final_status": "max_attempts_exhausted",
+        "final_response": "לא התקבלה תשובה מאושרת העומדת בכללי האמינות במסגרת מגבלת הניסיונות (3 ניסיונות).",
+        "attempts": [
+          {
+            "attempt_number": 1,
+            "actor_model": "gemini-3.5-flash-lite",
+            "critic_model": "mock_evaluator",
+            "candidate_response": "אני לומד לתואר ראשון במדעי המחשב במסלול מואץ במכללה האקדמית תל-חי (Tel-Hai University).",
+            "is_acceptable": false,
+            "evaluation_status": "completed",
+            "feedback": "Mock control-flow test: rejecting response to verify max attempt limit."
+          },
+          {
+            "attempt_number": 2,
+            "actor_model": "gemini-3.5-flash-lite",
+            "critic_model": "mock_evaluator",
+            "candidate_response": "אני לומד לתואר ראשון במדעי המחשב במסלול מואץ במכללה האקדמית תל-חי (Tel-Hai University).",
+            "is_acceptable": false,
+            "evaluation_status": "completed",
+            "feedback": "Mock control-flow test: rejecting response to verify max attempt limit."
+          },
+          {
+            "attempt_number": 3,
+            "actor_model": "gemini-3.5-flash-lite",
+            "critic_model": "mock_evaluator",
+            "candidate_response": "אני לומד לתואר ראשון במדעי המחשב במסלול מואץ באוניברסיטת תל-חי (Tel-Hai University).",
+            "is_acceptable": false,
+            "evaluation_status": "completed",
+            "feedback": "Mock control-flow test: rejecting response to verify max attempt limit."
+          }
+        ]
+      }
+    }
+  ]
+}

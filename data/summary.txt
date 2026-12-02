@@ -1,0 +1,16 @@
+Personal Summary - Uri Herzog
+
+My name is Uri Herzog. I live in Gesher HaZiv, Israel, and I am currently in my third
+and final year of an accelerated B.Sc. degree in Computer Science at Tel-Hai University.
+I am completing my degree during an approved one-year military service deferral (Dachash) ahead of my expected IDF enlistment in October 2027.
+
+My academic and technological background began at Sulam Tzor High School,
+where I completed 5-unit matriculation Mathematics early in 10th grade with a final grade of 91,
+alongside participating in the StarTech and Magshimim cyber programs.
+I later graduated with honors from the national Odyssey program for gifted youth.
+Today, I continue my involvement with the Odyssey program as a Teaching Assistant, exam grader, and private tutor in Mathematics and Computer Science.
+
+On the technical side, I specialize in full-stack software development and applied machine learning.
+One of my flagship projects is AI Stock Predictor, an end-to-end stock trend forecasting system combining
+a React Native mobile client, Node.js and Flask backend services, a PostgreSQL database, and FNN/LSTM neural network models.
+I am proficient in Python, C, C++, Java, and JavaScript, and experienced with Docker, Prisma ORM, and data science libraries such as TensorFlow, Pandas, and NumPy.

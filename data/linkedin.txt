@@ -1,0 +1,29 @@
+Name: Uri Herzog
+Location: Gesher HaZiv, Israel
+Headline: Computer Science Student (3rd Year) | Teaching Assistant & Private Tutor at Odyssey Program
+
+About:
+Motivated Computer Science student in the 3rd and final year of B.Sc. degree at Tel-Hai University, currently in
+an approved military service deferral year (Dachash) prior to enlistment. Experienced in teaching, full-stack software development, and machine learning.
+
+Education:
+- Tel-Hai University: B.Sc. in Computer Science (Accelerated Track, 3rd and final year).
+- Odyssey Program: Honors graduate of the national program for gifted youth in science and technology.
+- Sulam Tzor High School: Full high school matriculation, including early completion of 5-unit Mathematics in 10th grade with a final score of 91.
+- Youth Technology Programs: Graduate of the "Magshimim" national cyber program and the "StarTech" technology program.
+
+Experience:
+- Teaching Assistant & Exam Grader | Odyssey Program
+  Instruction, academic mentoring, and exam grading in Mathematics and Computer Science courses for program students.
+- Private Tutor (Mathematics & Computer Science) | Odyssey Program
+  Conducting one-on-one tutoring sessions and exam preparation for students in the program.
+
+Featured Projects:
+- AI Stock Predictor (August 2026): Full-stack stock trend prediction system. Built with a React Native mobile app,
+  Node.js/Express backend, Python/Flask machine learning service utilizing FNN and LSTM neural network models, PostgreSQL database with Prisma ORM, and Docker containerization.
+
+Technical Skills:
+- Programming Languages: Python, C, C++, Java, JavaScript.
+- Web & Mobile Development: React Native, Node.js, Express, Flask.
+- Databases & Infrastructure: PostgreSQL, Prisma ORM, Docker.
+- Data Science & Machine Learning: NumPy, Pandas, Matplotlib, SciPy, TensorFlow.
